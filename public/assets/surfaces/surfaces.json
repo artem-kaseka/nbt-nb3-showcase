@@ -1,0 +1,27 @@
+{
+  "placeholder": false,
+  "paperBg": {
+    "file": "surfaces/paper-bg.webp",
+    "width": 1024,
+    "height": 1024,
+    "mode": "tile"
+  },
+  "paperGrain": {
+    "file": "surfaces/paper-grain.webp",
+    "width": 1024,
+    "height": 1024,
+    "mode": "tile"
+  },
+  "holeHatching": {
+    "file": "surfaces/hole-hatching.webp",
+    "width": 1024,
+    "height": 1024,
+    "mode": "tile"
+  },
+  "physicsTray": {
+    "file": "surfaces/physics-tray.webp",
+    "width": 1920,
+    "height": 480,
+    "mode": "cover"
+  }
+}

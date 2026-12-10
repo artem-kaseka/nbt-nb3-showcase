@@ -1,0 +1,53 @@
+{
+  "width": 1920,
+  "height": 1080,
+  "zSandwichedAfterOrder": 2,
+  "placeholder": false,
+  "layers": [
+    {
+      "id": "layer-1",
+      "file": "layers/layer-1.png",
+      "order": 1,
+      "z": -2,
+      "parallax": 0.15,
+      "label": "Sky Paper Backdrop",
+      "chip": "L1 SKY PAPER"
+    },
+    {
+      "id": "layer-2",
+      "file": "layers/layer-2.png",
+      "order": 2,
+      "z": -1,
+      "parallax": 0.4,
+      "label": "Folded Print Towers",
+      "chip": "L2 PRINT TOWERS"
+    },
+    {
+      "id": "layer-3",
+      "file": "layers/layer-3.png",
+      "order": 3,
+      "z": 0,
+      "parallax": 0.7,
+      "label": "Kiosk Street Terrace",
+      "chip": "L3 KIOSK STREET"
+    },
+    {
+      "id": "layer-4",
+      "file": "layers/layer-4.png",
+      "order": 4,
+      "z": 1,
+      "parallax": 1.05,
+      "label": "Moji & Hero Props",
+      "chip": "L4 MOJI & PROPS"
+    },
+    {
+      "id": "layer-5",
+      "file": "layers/layer-5.png",
+      "order": 5,
+      "z": 2,
+      "parallax": 1.55,
+      "label": "Near Ticket Frame",
+      "chip": "L5 TICKET FRAME"
+    }
+  ]
+}

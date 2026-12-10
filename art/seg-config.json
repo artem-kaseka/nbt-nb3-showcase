@@ -1,0 +1,62 @@
+{
+  "backgroundHex": "#000000",
+  "objects": [
+    {
+      "id": "moji",
+      "label": "Moji the Gecko Courier",
+      "chip": "NATIVE RGBA",
+      "sourceHex": "#0000FF",
+      "targetHex": "#1B4DFF",
+      "maxDist": 110
+    },
+    {
+      "id": "postbox",
+      "label": "Vermilion Enamel Postbox",
+      "chip": "NATIVE RGBA",
+      "sourceHex": "#FF0000",
+      "targetHex": "#FF3B2F",
+      "maxDist": 110
+    },
+    {
+      "id": "ticket-crate",
+      "label": "Folded Ticket Crate",
+      "chip": "NATIVE RGBA",
+      "sourceHex": "#FFFF00",
+      "targetHex": "#D97706",
+      "maxDist": 95
+    },
+    {
+      "id": "soda-can",
+      "label": "Solar Soda Curved Can",
+      "chip": "NATIVE RGBA",
+      "sourceHex": "#00FF00",
+      "targetHex": "#FFB81C",
+      "maxDist": 95
+    },
+    {
+      "id": "paper-pinwheel",
+      "label": "Origami Paper Pinwheel",
+      "chip": "NATIVE RGBA",
+      "sourceHex": "#FF00FF",
+      "targetHex": "#EC4899",
+      "maxDist": 95
+    },
+    {
+      "id": "delivery-bike",
+      "label": "Cobalt Courier Bike",
+      "chip": "NATIVE RGBA",
+      "sourceHex": "#00FFFF",
+      "targetHex": "#7C3AED",
+      "maxDist": 95
+    },
+    {
+      "id": "enamel-sign",
+      "label": "Solar Soda Enamel Sign",
+      "chip": "NATIVE RGBA",
+      "sourceHex": "#FF8000",
+      "targetHex": "#00C2A8",
+      "maxDist": 75,
+      "roi": [950, 200, 620, 240]
+    }
+  ]
+}

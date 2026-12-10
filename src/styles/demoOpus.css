@@ -1,0 +1,24 @@
+/* Opus cut: one full-bleed 16:9 canvas, nothing else on the page. */
+html.is-opus-mode,
+html.is-opus-mode body {
+  margin: 0;
+  height: 100%;
+  overflow: hidden;
+  background: #14151a;
+}
+html.is-opus-mode #app {
+  position: fixed;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  max-width: none;
+  padding: 0;
+}
+.opus-canvas {
+  display: block;
+  width: min(100vw, 177.7778vh);
+  height: min(100vh, 56.25vw);
+}
+html.is-opus-mode body > *:not(#app):not(script) {
+  display: none !important;
+}

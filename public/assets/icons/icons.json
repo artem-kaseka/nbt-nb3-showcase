@@ -1,0 +1,36 @@
+{
+  "size": 512,
+  "placeholder": false,
+  "icons": [
+    {
+      "id": "lantern",
+      "file": "icons/icon-lantern.png",
+      "label": "Amber Seed Lantern"
+    },
+    {
+      "id": "layers",
+      "file": "icons/icon-layers.png",
+      "label": "Five Folded Planes"
+    },
+    {
+      "id": "peel",
+      "file": "icons/icon-peel.png",
+      "label": "Peeled Sticker Corner"
+    },
+    {
+      "id": "swatch",
+      "file": "icons/icon-swatch.png",
+      "label": "Hex Lock Ink Swatch"
+    },
+    {
+      "id": "sound",
+      "file": "icons/icon-sound.png",
+      "label": "Audio Toggle Bell"
+    },
+    {
+      "id": "stamp-moji",
+      "file": "icons/stamp-moji.png",
+      "label": "Moji Festival Passport Stamp"
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "sheetFile": "character/moji-sheet.webp",
+  "aspect": "4:5",
+  "width": 1024,
+  "height": 1280,
+  "placeholder": false,
+  "anchor": {
+    "x": 0.5,
+    "y": 0.54
+  },
+  "frames": [
+    {
+      "id": "moji-1",
+      "file": "character/moji-1.webp",
+      "title": "35mm Macro Diorama",
+      "chip": "35MM MACRO DIORAMA",
+      "accentHex": "#1B4DFF"
+    },
+    {
+      "id": "moji-2",
+      "file": "character/moji-2.webp",
+      "title": "Ukiyo-e Woodblock",
+      "chip": "UKIYO-E WOODBLOCK",
+      "accentHex": "#FF3B2F"
+    },
+    {
+      "id": "moji-3",
+      "file": "character/moji-3.webp",
+      "title": "Architectural Blueprint",
+      "chip": "ARCHITECTURAL BLUEPRINT",
+      "accentHex": "#6BA8FF"
+    },
+    {
+      "id": "moji-4",
+      "file": "character/moji-4.webp",
+      "title": "Designer Vinyl Toy",
+      "chip": "DESIGNER VINYL TOY",
+      "accentHex": "#FFB81C"
+    },
+    {
+      "id": "moji-5",
+      "file": "character/moji-5.webp",
+      "title": "Rainy Twilight Rooftop",
+      "chip": "RAINY ROOFTOP",
+      "accentHex": "#FFAA1D"
+    }
+  ]
+}

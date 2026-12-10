@@ -1,0 +1,37 @@
+{
+  "width": 1920,
+  "height": 1080,
+  "placeholder": false,
+  "titles": [
+    {
+      "id": "split",
+      "file": "titles/title-split.webp",
+      "ink": "#14151A",
+      "punch": "FIVE LIVE PLANES"
+    },
+    {
+      "id": "lift",
+      "file": "titles/title-lift.webp",
+      "ink": "#14151A",
+      "punch": "PEEL ONE OBJECT"
+    },
+    {
+      "id": "relight",
+      "file": "titles/title-relight.webp",
+      "ink": "#FAF7F0",
+      "punch": "RELIGHT FROM DEPTH"
+    },
+    {
+      "id": "edits",
+      "file": "titles/title-edits.webp",
+      "ink": "#14151A",
+      "punch": "SURGICAL EDIT CHAIN"
+    },
+    {
+      "id": "moji",
+      "file": "titles/title-moji.webp",
+      "ink": "#FAF7F0",
+      "punch": "ONE CONSISTENT HERO"
+    }
+  ]
+}

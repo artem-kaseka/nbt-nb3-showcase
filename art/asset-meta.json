@@ -1,0 +1,374 @@
+{
+  "character/moji-sheet.webp": {
+    "act": "character",
+    "nb3Feature": "character-reference-sheet",
+    "route": "native",
+    "placeholder": false
+  },
+  "hero/hero.webp": {
+    "act": "hero",
+    "nb3Feature": "base-scene",
+    "route": "native",
+    "placeholder": false
+  },
+  "relight/day.webp": {
+    "act": "relight",
+    "nb3Feature": "relight-day-plate",
+    "route": "native",
+    "placeholder": false
+  },
+  "cutouts/hole-fill.webp": {
+    "act": "cutouts",
+    "nb3Feature": "inpainting-hole-fill",
+    "route": "native",
+    "placeholder": false
+  },
+  "perception/seg.png": {
+    "act": "perception",
+    "nb3Feature": "instance-segmentation",
+    "route": "prompted",
+    "placeholder": false
+  },
+  "layers/layer-4.png": {
+    "act": "layers",
+    "nb3Feature": "layer-decomposition-props",
+    "route": "local",
+    "placeholder": false
+  },
+  "cutouts/moji.png": {
+    "act": "cutouts",
+    "nb3Feature": "seg-extracted-cutout",
+    "route": "local",
+    "placeholder": false
+  },
+  "cutouts/postbox.png": {
+    "act": "cutouts",
+    "nb3Feature": "seg-extracted-cutout",
+    "route": "local",
+    "placeholder": false
+  },
+  "cutouts/ticket-crate.png": {
+    "act": "cutouts",
+    "nb3Feature": "seg-extracted-cutout",
+    "route": "local",
+    "placeholder": false
+  },
+  "cutouts/soda-can.png": {
+    "act": "cutouts",
+    "nb3Feature": "seg-extracted-cutout",
+    "route": "local",
+    "placeholder": false
+  },
+  "cutouts/paper-pinwheel.png": {
+    "act": "cutouts",
+    "nb3Feature": "seg-extracted-cutout",
+    "route": "local",
+    "placeholder": false
+  },
+  "cutouts/delivery-bike.png": {
+    "act": "cutouts",
+    "nb3Feature": "seg-extracted-cutout",
+    "route": "local",
+    "placeholder": false
+  },
+  "cutouts/enamel-sign.png": {
+    "act": "cutouts",
+    "nb3Feature": "seg-extracted-cutout",
+    "route": "local",
+    "placeholder": false
+  },
+  "perception/depth.webp": {
+    "act": "perception",
+    "nb3Feature": "monocular-metric-depth",
+    "route": "prompted",
+    "placeholder": false
+  },
+  "perception/normal.webp": {
+    "act": "perception",
+    "nb3Feature": "surface-normal-map",
+    "route": "prompted",
+    "placeholder": false
+  },
+  "layers/layer-1.png": {
+    "act": "layers",
+    "nb3Feature": "layer-decomposition-sky",
+    "route": "prompted",
+    "placeholder": false
+  },
+  "layers/layer-2.png": {
+    "act": "layers",
+    "nb3Feature": "layer-decomposition-chroma",
+    "route": "prompted",
+    "placeholder": false
+  },
+  "layers/layer-5.png": {
+    "act": "layers",
+    "nb3Feature": "layer-decomposition-chroma",
+    "route": "prompted",
+    "placeholder": false
+  },
+  "layers/layer-3.png": {
+    "act": "layers",
+    "nb3Feature": "layer-decomposition-chroma",
+    "route": "prompted",
+    "placeholder": false
+  },
+  "relight/dusk.webp": {
+    "act": "relight",
+    "nb3Feature": "relight-dusk-plate",
+    "route": "native",
+    "placeholder": false
+  },
+  "relight/golden.webp": {
+    "act": "relight",
+    "nb3Feature": "relight-golden-plate",
+    "route": "native",
+    "placeholder": false
+  },
+  "edits/edit-0.webp": {
+    "act": "edits",
+    "nb3Feature": "base-scene",
+    "route": "native",
+    "placeholder": false
+  },
+  "character/moji-1.webp": {
+    "act": "character",
+    "nb3Feature": "character-consistency",
+    "route": "native",
+    "placeholder": false
+  },
+  "edits/edit-1.webp": {
+    "act": "edits",
+    "nb3Feature": "exact-hex-recolor",
+    "route": "native",
+    "placeholder": false
+  },
+  "edits/masks/edit-1-mask.png": {
+    "act": "edits",
+    "nb3Feature": "pixel-diff-mask",
+    "route": "local",
+    "placeholder": false
+  },
+  "character/moji-2.webp": {
+    "act": "character",
+    "nb3Feature": "character-consistency",
+    "route": "native",
+    "placeholder": false
+  },
+  "edits/edit-2.webp": {
+    "act": "edits",
+    "nb3Feature": "font-by-name-restyle",
+    "route": "native",
+    "placeholder": false
+  },
+  "edits/masks/edit-2-mask.png": {
+    "act": "edits",
+    "nb3Feature": "pixel-diff-mask",
+    "route": "local",
+    "placeholder": false
+  },
+  "text/sign-en.webp": {
+    "act": "text",
+    "nb3Feature": "in-image-text-en",
+    "route": "native",
+    "placeholder": false
+  },
+  "character/moji-3.webp": {
+    "act": "character",
+    "nb3Feature": "character-consistency",
+    "route": "native",
+    "placeholder": false
+  },
+  "edits/edit-3.webp": {
+    "act": "edits",
+    "nb3Feature": "in-image-translation-uk",
+    "route": "native",
+    "placeholder": false
+  },
+  "edits/masks/edit-3-mask.png": {
+    "act": "edits",
+    "nb3Feature": "pixel-diff-mask",
+    "route": "local",
+    "placeholder": false
+  },
+  "text/sign-uk.webp": {
+    "act": "text",
+    "nb3Feature": "in-image-translation-uk",
+    "route": "native",
+    "placeholder": false
+  },
+  "character/moji-4.webp": {
+    "act": "character",
+    "nb3Feature": "character-consistency",
+    "route": "native",
+    "placeholder": false
+  },
+  "edits/edit-4.webp": {
+    "act": "edits",
+    "nb3Feature": "in-image-translation-ja",
+    "route": "native",
+    "placeholder": false
+  },
+  "edits/masks/edit-4-mask.png": {
+    "act": "edits",
+    "nb3Feature": "pixel-diff-mask",
+    "route": "local",
+    "placeholder": false
+  },
+  "text/sign-ja.webp": {
+    "act": "text",
+    "nb3Feature": "in-image-translation-ja",
+    "route": "native",
+    "placeholder": false
+  },
+  "character/moji-5.webp": {
+    "act": "character",
+    "nb3Feature": "character-consistency",
+    "route": "native",
+    "placeholder": false
+  },
+  "edits/edit-5.webp": {
+    "act": "edits",
+    "nb3Feature": "curved-surface-wrap",
+    "route": "native",
+    "placeholder": false
+  },
+  "edits/masks/edit-5-mask.png": {
+    "act": "edits",
+    "nb3Feature": "pixel-diff-mask",
+    "route": "local",
+    "placeholder": false
+  },
+  "text/can-label.webp": {
+    "act": "text",
+    "nb3Feature": "curved-surface-wrap",
+    "route": "native",
+    "placeholder": false
+  },
+  "text/sign-es.webp": {
+    "act": "text",
+    "nb3Feature": "in-image-translation-es",
+    "route": "native",
+    "placeholder": false
+  },
+  "edits/edit-6.webp": {
+    "act": "edits",
+    "nb3Feature": "multi-turn-relight",
+    "route": "native",
+    "placeholder": false
+  },
+  "edits/masks/edit-6-mask.png": {
+    "act": "edits",
+    "nb3Feature": "pixel-diff-mask",
+    "route": "local",
+    "placeholder": false
+  },
+  "cards/card-back.webp": {
+    "act": "cards",
+    "nb3Feature": "surface-print-design",
+    "route": "native",
+    "placeholder": false
+  },
+  "cards/card-frame.png": {
+    "act": "cards",
+    "nb3Feature": "surface-chroma-frame",
+    "route": "prompted",
+    "placeholder": false
+  },
+  "surfaces/paper-bg.webp": {
+    "act": "surfaces",
+    "nb3Feature": "tactile-paper-texture",
+    "route": "native",
+    "placeholder": false
+  },
+  "surfaces/hole-hatching.webp": {
+    "act": "surfaces",
+    "nb3Feature": "tactile-hatching-pattern",
+    "route": "native",
+    "placeholder": false
+  },
+  "surfaces/paper-grain.webp": {
+    "act": "surfaces",
+    "nb3Feature": "tactile-grain-overlay",
+    "route": "native",
+    "placeholder": false
+  },
+  "surfaces/physics-tray.webp": {
+    "act": "surfaces",
+    "nb3Feature": "tactile-physics-tray",
+    "route": "native",
+    "placeholder": false
+  },
+  "titles/title-split.webp": {
+    "act": "titles",
+    "nb3Feature": "tactile-title-backdrop",
+    "route": "native",
+    "placeholder": false
+  },
+  "titles/title-lift.webp": {
+    "act": "titles",
+    "nb3Feature": "tactile-title-backdrop",
+    "route": "native",
+    "placeholder": false
+  },
+  "titles/title-edits.webp": {
+    "act": "titles",
+    "nb3Feature": "tactile-title-backdrop",
+    "route": "native",
+    "placeholder": false
+  },
+  "titles/title-relight.webp": {
+    "act": "titles",
+    "nb3Feature": "tactile-title-backdrop",
+    "route": "native",
+    "placeholder": false
+  },
+  "finale/finale-backdrop.webp": {
+    "act": "finale",
+    "nb3Feature": "tactile-finale-backdrop",
+    "route": "native",
+    "placeholder": false
+  },
+  "titles/title-moji.webp": {
+    "act": "titles",
+    "nb3Feature": "tactile-title-backdrop",
+    "route": "native",
+    "placeholder": false
+  },
+  "icons/icon-lantern.png": {
+    "act": "icons",
+    "nb3Feature": "tactile-miniature-icon",
+    "route": "prompted",
+    "placeholder": false
+  },
+  "icons/icon-layers.png": {
+    "act": "icons",
+    "nb3Feature": "tactile-miniature-icon",
+    "route": "prompted",
+    "placeholder": false
+  },
+  "icons/icon-peel.png": {
+    "act": "icons",
+    "nb3Feature": "tactile-miniature-icon",
+    "route": "prompted",
+    "placeholder": false
+  },
+  "icons/icon-swatch.png": {
+    "act": "icons",
+    "nb3Feature": "tactile-miniature-icon",
+    "route": "prompted",
+    "placeholder": false
+  },
+  "icons/stamp-moji.png": {
+    "act": "icons",
+    "nb3Feature": "tactile-brand-stamp",
+    "route": "prompted",
+    "placeholder": false
+  },
+  "icons/icon-sound.png": {
+    "act": "icons",
+    "nb3Feature": "tactile-miniature-icon",
+    "route": "prompted",
+    "placeholder": false
+  }
+}

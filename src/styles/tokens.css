@@ -1,0 +1,62 @@
+/**
+ * UNFLATTEN (Concept v2 Final) — Design Tokens
+ * Synced verbatim to art/ART.md (Daylight Risograph / Bauhaus chromatic palette)
+ * Strict 2 font families (Space Grotesk + JetBrains Mono), 3 body sizes.
+ */
+
+:root {
+  /* Core Surfaces */
+  --bg: #F6F1E4;
+  --paper: #F6F1E4;
+  --surface: #EBE4D3;
+  --paper-deep: #EBE4D3;
+  --surface-card: #FAF7F0;
+  --surface-ink: #14151A;
+
+  /* Typography Colors */
+  --text: #14151A;
+  --ink: #14151A;
+  --muted: #4C5264;
+  --ink-muted: #4C5264;
+  --text-inv: #FAF7F0;
+
+  /* Chromatic Accents */
+  --accent: #1B4DFF;      /* Moji cobalt */
+  --cobalt: #1B4DFF;
+  --secondary: #FF3B2F;   /* Risograph vermilion */
+  --vermilion: #FF3B2F;
+  --gold: #FFB81C;        /* Marigold soda & amber seed-lantern */
+  --marigold: #FFB81C;
+  --lantern: #FFAA1D;
+  --hex-lock: #00C2A8;    /* Exact Bauhaus turquoise target in Act 4 Edit 1 */
+  --dusk-sky: #14151A;
+
+  /* Borders */
+  --border-ink: rgba(20, 21, 26, 0.16);
+  --border: rgba(20, 21, 26, 0.16);
+  --border-strong: rgba(20, 21, 26, 0.34);
+
+  /* Typography — Max 2 font families (bundled via @fontsource) */
+  --font-display: 'Space Grotesk', system-ui, -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+
+  /* Strict 3-size body scale (+ exempt Hero H1 & navbar wordmark) */
+  --text-hero: clamp(4rem, min(14vw, 22dvh), 13.5rem);
+  --text-heading: clamp(2rem, 4vw, 3.5rem);
+  --text-body: clamp(1rem, 1.15vw, 1.125rem);
+  --text-sm: 0.8125rem;
+
+  /* Motion — fast, crisp motion-design curves */
+  --ease-snap: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-punch: cubic-bezier(0.16, 1, 0.3, 1);
+  --dur-fast: 150ms;
+  --dur-mid: 220ms;
+
+  /* Layout */
+  --header-h: 64px;
+  --stage-max: 1380px;
+  --gutter: clamp(16px, 3vw, 44px);
+  --radius-sm: 4px;
+  --radius-md: 10px;
+  --radius-lg: 16px;
+}

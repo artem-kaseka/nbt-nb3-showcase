@@ -1,0 +1,91 @@
+{
+  "width": 1920,
+  "height": 1080,
+  "placeholder": false,
+  "steps": [
+    {
+      "index": 0,
+      "id": "edit-0",
+      "file": "edits/edit-0.webp",
+      "maskFile": null,
+      "label": "Original Kiosk Close-Up",
+      "chip": "ORIGINAL INPUT",
+      "prompt": "Daylight macro shot of the Print & Fizz kiosk counter, cobalt enamel sign, and marigold curved aluminum soda can.",
+      "hex": "#FFB81C",
+      "untouchedPct": 100,
+      "nb3Feature": "base-scene"
+    },
+    {
+      "index": 1,
+      "id": "edit-1",
+      "file": "edits/edit-1.webp",
+      "maskFile": "edits/masks/edit-1-mask.png",
+      "label": "Exact Hex Recolor",
+      "chip": "HEX LOCK #00C2A8",
+      "prompt": "Recolor only the glossy soda can body to exact hex #00C2A8 while keeping reflections, logo, and kiosk untouched.",
+      "hex": "#00C2A8",
+      "untouchedPct": 97.5,
+      "nb3Feature": "exact-hex-recolor"
+    },
+    {
+      "index": 2,
+      "id": "edit-2",
+      "file": "edits/edit-2.webp",
+      "maskFile": "edits/masks/edit-2-mask.png",
+      "label": "Font Restyle & Text Swap",
+      "chip": "FONT RESTYLE",
+      "prompt": "Swap only the enamel shop sign lettering to 'UNFLATTEN' in bold geometric Bauhaus condensed type.",
+      "hex": "#1B4DFF",
+      "untouchedPct": 97.2,
+      "nb3Feature": "font-by-name-restyle"
+    },
+    {
+      "index": 3,
+      "id": "edit-3",
+      "file": "edits/edit-3.webp",
+      "maskFile": "edits/masks/edit-3-mask.png",
+      "label": "In-Image Translation (Ukrainian)",
+      "chip": "IN-IMAGE TYPE: Українська",
+      "prompt": "Translate only the enamel shop sign text into Ukrainian 'РОЗГОРНУТИ' matching raised enamel sheen and lighting.",
+      "hex": "#1B4DFF",
+      "untouchedPct": 97,
+      "nb3Feature": "in-image-translation-uk"
+    },
+    {
+      "index": 4,
+      "id": "edit-4",
+      "file": "edits/edit-4.webp",
+      "maskFile": "edits/masks/edit-4-mask.png",
+      "label": "In-Image Translation (Japanese)",
+      "chip": "IN-IMAGE TYPE: 日本語",
+      "prompt": "Translate only the enamel shop sign text into Japanese 'アンフラット' preserving sign lighting and perspective.",
+      "hex": "#1B4DFF",
+      "untouchedPct": 96.6,
+      "nb3Feature": "in-image-translation-ja"
+    },
+    {
+      "index": 5,
+      "id": "edit-5",
+      "file": "edits/edit-5.webp",
+      "maskFile": "edits/masks/edit-5-mask.png",
+      "label": "Curved Surface Label Wrap",
+      "chip": "CURVED WRAP",
+      "prompt": "Wrap a bold vermilion-and-cream 'EDITION 03' geometric festival label around the curved cylindrical soda can.",
+      "hex": "#FF3B2F",
+      "untouchedPct": 97.2,
+      "nb3Feature": "curved-surface-wrap"
+    },
+    {
+      "index": 6,
+      "id": "edit-6",
+      "file": "edits/edit-6.webp",
+      "maskFile": "edits/masks/edit-6-mask.png",
+      "label": "Golden Rain Lighting Shift",
+      "chip": "SCENE RELIGHT",
+      "prompt": "Shift the exact same locked kiosk to twilight rain with warm interior shop-lamp glow and wet counter reflections.",
+      "hex": "#FFAA1D",
+      "untouchedPct": 1.3,
+      "nb3Feature": "multi-turn-relight"
+    }
+  ]
+}

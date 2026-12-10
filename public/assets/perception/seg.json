@@ -1,0 +1,182 @@
+{
+  "width": 1920,
+  "height": 1080,
+  "holeFillFile": "cutouts/hole-fill.webp",
+  "objects": [
+    {
+      "id": "moji",
+      "label": "Moji the Gecko Courier",
+      "chip": "NATIVE RGBA",
+      "colorHex": "#1B4DFF",
+      "rgb": [
+        27,
+        77,
+        255
+      ],
+      "bbox": [
+        523,
+        485,
+        228,
+        457
+      ],
+      "normBbox": [
+        0.2724,
+        0.44907,
+        0.11875,
+        0.42315
+      ],
+      "cutoutFile": "cutouts/moji.png",
+      "areaPct": 3.31
+    },
+    {
+      "id": "postbox",
+      "label": "Vermilion Enamel Postbox",
+      "chip": "NATIVE RGBA",
+      "colorHex": "#FF3B2F",
+      "rgb": [
+        255,
+        59,
+        47
+      ],
+      "bbox": [
+        155,
+        672,
+        181,
+        285
+      ],
+      "normBbox": [
+        0.08073,
+        0.62222,
+        0.09427,
+        0.26389
+      ],
+      "cutoutFile": "cutouts/postbox.png",
+      "areaPct": 1.87
+    },
+    {
+      "id": "ticket-crate",
+      "label": "Folded Ticket Crate",
+      "chip": "NATIVE RGBA",
+      "colorHex": "#D97706",
+      "rgb": [
+        217,
+        119,
+        6
+      ],
+      "bbox": [
+        946,
+        781,
+        187,
+        142
+      ],
+      "normBbox": [
+        0.49271,
+        0.72315,
+        0.0974,
+        0.13148
+      ],
+      "cutoutFile": "cutouts/ticket-crate.png",
+      "areaPct": 1
+    },
+    {
+      "id": "soda-can",
+      "label": "Solar Soda Curved Can",
+      "chip": "NATIVE RGBA",
+      "colorHex": "#FFB81C",
+      "rgb": [
+        255,
+        184,
+        28
+      ],
+      "bbox": [
+        1112,
+        550,
+        107,
+        189
+      ],
+      "normBbox": [
+        0.57917,
+        0.50926,
+        0.05573,
+        0.175
+      ],
+      "cutoutFile": "cutouts/soda-can.png",
+      "areaPct": 0.84
+    },
+    {
+      "id": "paper-pinwheel",
+      "label": "Origami Paper Pinwheel",
+      "chip": "NATIVE RGBA",
+      "colorHex": "#EC4899",
+      "rgb": [
+        236,
+        72,
+        153
+      ],
+      "bbox": [
+        1319,
+        592,
+        97,
+        155
+      ],
+      "normBbox": [
+        0.68698,
+        0.54815,
+        0.05052,
+        0.14352
+      ],
+      "cutoutFile": "cutouts/paper-pinwheel.png",
+      "areaPct": 0.3
+    },
+    {
+      "id": "delivery-bike",
+      "label": "Cobalt Courier Bike",
+      "chip": "NATIVE RGBA",
+      "colorHex": "#7C3AED",
+      "rgb": [
+        124,
+        58,
+        237
+      ],
+      "bbox": [
+        1478,
+        674,
+        330,
+        276
+      ],
+      "normBbox": [
+        0.76979,
+        0.62407,
+        0.17188,
+        0.25556
+      ],
+      "cutoutFile": "cutouts/delivery-bike.png",
+      "areaPct": 1.5
+    },
+    {
+      "id": "enamel-sign",
+      "label": "Solar Soda Enamel Sign",
+      "chip": "NATIVE RGBA",
+      "colorHex": "#00C2A8",
+      "rgb": [
+        0,
+        194,
+        168
+      ],
+      "bbox": [
+        1069,
+        244,
+        416,
+        154
+      ],
+      "normBbox": [
+        0.55677,
+        0.22593,
+        0.21667,
+        0.14259
+      ],
+      "cutoutFile": "cutouts/enamel-sign.png",
+      "areaPct": 2.26
+    }
+  ]
+}
